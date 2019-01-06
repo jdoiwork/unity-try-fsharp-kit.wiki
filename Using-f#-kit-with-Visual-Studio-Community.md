@@ -13,3 +13,4 @@ public class FSharpBuildOSX
 ```
 
 # Open `FSharpProject.sln` in Project Folder with Visual Studio Community
+![open sln](https://github.com/jdoiwork/unity-try-fsharp-kit/wiki/images/open-sln.png)
