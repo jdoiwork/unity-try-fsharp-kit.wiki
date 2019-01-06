@@ -8,26 +8,21 @@ F# kit by noobtuts.com
 
 1. Project エリアを右クリックして、`Create/F＃ Script`を選択します。
 2. 開いて変更します。
-3. F＃kitが再構築するのを待ちます。
+3. `F＃kit`がスクリプトをビルドするのを待ちます。
 4. ゲームオブジェクトを選択し、`[Add Component]/[スクリプト]`をクリックして追加します。
 
-# 注釈
+# 諸注意
   - `Xamarin/MonoDevelop/Visual Studio`で使用する場合、 `.sln` と `.fsproj` ファイルは、プロジェクトのデフォルトの `.sln` ファイルの隣りにあります。
-  - .fs files can't be dragged onto GameObjects directly. Always select
-    Add Component->Scripts->Script.fs instead.
-  - F# kit looks in the default install directory for Xamarin etc.
-    If you installed in another location, you can either reinstall in the
-    default location or modify the F# kit Scripts accordingly.
-  - Do not move or rename the F#kit folder.
+  - `.fs` ファイルを `GameObject` に直接ドラッグすることはできません。 代わりに常に`Add Component/Scripts/Script.fs` を選択してください。
+  - `F＃kit` は `Xamarin` などのデフォルトのインストールディレクトリを調べます。 別の場所にインストールした場合は、デフォルトの場所に再インストールするか、それに応じて `F＃kitスクリプト` を変更します。
+  - `F#kit` フォルダーを移動したり名前を変更したりしないでください。
 
-How F# kit works:
-  - It detects .fs file changes with an Editor Extension
-  - It then creates a complete Xamarin F# Library solution
-  - It then builds the solution
-  - Results can then be found in the F#Out folder
+# F# kit の仕組み
+1. Unityのエディター拡張機能で `.fs` ファイルの変更を検出します
+1. その後、完全なXamarin F＃Libraryソリューションを作成します
+1. その後、ソリューションをビルドします
+1. ビルド結果は `F#Out` にあります
 
-Future:
-  - Unity talked about using Xamarin some day. Then F# kit wouldn't have to
-    download it manually, which will make everything simpler.
-  - Your F# scripts are only aware of UnityEngine.dll. They can't refer to other
-    C# scripts and such.
+# 特徴
+  - UnityはいつかXamarinを使うことについて話しました。 そうすれば、F＃kitはそれを手動でダウンロードする必要がなくなり、すべてが簡単になります。
+  - あなたのF＃スクリプトは`UnityEngine.dll` だけを知っています。 他のC＃スクリプトなどを参照することはできません。
